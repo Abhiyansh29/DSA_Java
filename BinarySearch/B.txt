@@ -1,0 +1,3 @@
+Binary search is an algo which is always applicable whenever we are performing search in a sorted area
+
+Example==Dictionary
